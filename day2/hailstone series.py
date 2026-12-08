@@ -1,11 +1,11 @@
 n=int(input("enter:  "))
 
-print(n,end=" ")
+print(n,end="->")
 while n!=1:
   if n%2!=0:
     n=3*n+1
-    print(n,end=" ")
+    print(n,end="->")
   else:
     n=n//2
-    print(n,end=" ")
+    print(n,end="->")
 
