@@ -1,3 +1,5 @@
+# reverse a string without slicing or built-in functions
+
 st="Hello"
 for i in range(-1,-(len(st)+1),-1):
   print(st[i],end="")
