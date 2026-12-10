@@ -9,9 +9,13 @@ for i in range(n):
   print()
 
 '''
-enter n: 3
+enter n: 6
 enter m: 4
 * * * * 
 * - - * 
+* - - * 
+* - - * 
+* - - * 
 * * * * 
+
 '''
