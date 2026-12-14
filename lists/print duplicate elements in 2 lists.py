@@ -7,3 +7,9 @@ for i in arr1:
 print(res)
 
 # output:[10, 19, 99]
+
+for ch in arr1:
+  for ele in arr2:
+    if ch==ele and ch not in res:
+      res.append(ch)
+print(res)
