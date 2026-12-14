@@ -1,0 +1,9 @@
+arr=[10,20,30,10,88,66,10,22,10]
+val=10
+for i in range(len(arr)):
+  ch=arr[i]
+  if ch==val:
+    arr[i]='*'
+print(arr)
+
+# output:['*', 20, 30, '*', 88, 66, '*', 22, '*']
