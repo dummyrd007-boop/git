@@ -41,6 +41,14 @@ print(n)
 m=[1,2,3,4,5,6]
 res=[ch for ch in m if ch %2==0]
 sq=[ch**2 for ch in m]
+print(res)
+print(sq)
+
+# all and any function
+q=[1,2,3,0]
+print(all(q))
+print(any(q))
+
 
 '''
 OUTPUT:
@@ -66,6 +74,7 @@ OUTPUT:
 [1, 1, 3, 2, 2, 2]
 [2, 4, 6]
 [1, 4, 9, 16, 25, 36]
+
+False
+True
 '''
-print(res)
-print(sq)
