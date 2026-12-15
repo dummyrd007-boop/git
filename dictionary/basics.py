@@ -30,3 +30,7 @@ for ch in c.values():
 key=['one','two','three']
 val=[1,2,3]  #output:{'one': 1, 'two': 2, 'three': 3}
 print(dict(zip(key,val)))
+
+d = {1: "Raj", 2: "Ganesh", 3: ["class"]}
+d[3].extend(["students", "faculty"])
+print(d)  # {1: 'Raj', 2: 'Ganesh', 3: ['class', 'students', 'faculty']}
