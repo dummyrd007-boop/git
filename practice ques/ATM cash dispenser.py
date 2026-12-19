@@ -14,7 +14,7 @@ else:
     amount=amount%200
 
     nh=amount//100
-    amount=amount%100
+    
     print(f"500:{nf}")
     print(f"200:{nt}")
     print(f"100:{nh}")
