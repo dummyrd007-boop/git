@@ -1,8 +1,6 @@
 n=153
 
-num=n
-power=len(str(n))
-sum=0n=153
+
 
 num=n
 power=len(str(n))
