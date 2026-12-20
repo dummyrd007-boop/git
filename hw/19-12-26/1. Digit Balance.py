@@ -11,3 +11,7 @@ while n>0:
     n=n//10
 diff=abs(es-os)
 print(diff)
+
+'''
+6
+'''
