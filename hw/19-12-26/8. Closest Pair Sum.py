@@ -15,3 +15,7 @@ while i < j:
         j -= 1      
 
 print(ans)
+
+'''
+18
+'''
