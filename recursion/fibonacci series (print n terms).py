@@ -7,13 +7,9 @@ def fib(n):
     return fib(n-2)+fib(n-1)
 
 for i in range(n):
-    print(fib(i))
+    print(fib(i),end=" ")
 
 
 '''
-0
-1
-1
-2
-3
+0 1 1 2 3 
 '''
