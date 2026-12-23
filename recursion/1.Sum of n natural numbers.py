@@ -1,4 +1,4 @@
-n=5 # range(number of terms)
+n=5 
 def sum(n):
     if n==0:
         return 0
