@@ -3,7 +3,7 @@ res=[]
 maxi=-1
 for i in range(len(arr)):
     ch=arr[i]
-    for j in range(i,len(arr)):
+    for j in range(i+1,len(arr)):
         if arr[j]>ch:
             maxi=arr[j]
             break
