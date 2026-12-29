@@ -66,12 +66,9 @@ sll.insertAtBeg(30)
 sll.insertAtBeg(20)
 sll.insertAtBeg(10)
 sll.insertAtEnd(40)
-sll.insertAtPos(25,3)
-sll.deletionAtBeg()
+sll.insertAtPos(25,3)   #10 -> 20 -> 25 -> 30 -> 40 -> None
+sll.deletionAtBeg()    #20 -> 25 -> 30 -> 40 -> None
 sll.display()
 
 
-'''
-20 -> 25 -> 30 -> 40 -> None
-'''
-    
+ 
